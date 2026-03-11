@@ -73,9 +73,9 @@ cd evilgophish
 **Step 2 — Download and replace the scripts:**
 ```bash
 # Download fixed scripts into the evilgophish directory
-wget https://raw.githubusercontent.com/YOURUSERNAME/evilgophish-fixed/main/setup.sh
-wget https://raw.githubusercontent.com/YOURUSERNAME/evilgophish-fixed/main/start.sh
-wget https://raw.githubusercontent.com/YOURUSERNAME/evilgophish-fixed/main/stop.sh
+wget https://raw.githubusercontent.com/OmarAlmasri/evilgophish-fixed/main/setup.sh
+wget https://raw.githubusercontent.com/OmarAlmasri/evilgophish-fixed/main/start.sh
+wget https://raw.githubusercontent.com/OmarAlmasri/evilgophish-fixed/main/stop.sh
 chmod +x setup.sh start.sh stop.sh
 ```
 
